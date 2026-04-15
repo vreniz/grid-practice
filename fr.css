@@ -1,0 +1,46 @@
+.container {
+    display: grid;
+    /* grid-template-rows: 100px 100px; */
+    grid-template-rows: repeat(2, 100px);
+    /* grid-template-columns: 1fr 3fr 1fr; */
+    grid-template-columns: 100px minmax(100px, 1fr) 1fr;
+    gap: 5px;
+    gap: 5px 10px;
+    /* This will set the row gap to 5px and the column gap to 10px */
+
+}
+
+.item-1 {
+    background-color: lightblue;
+}
+
+.item-2 {
+    background-color: lightcoral;
+}
+
+.item-3 {
+    background-color: lightpink;
+}
+
+/* .item-1 {
+    grid-row: 1/3;
+    grid-column: 1/7;
+    background-color: lightblue;
+}
+
+.item-2 {
+
+    grid-area: 2 / 4 / 4 / 6;
+    z-index: 1;
+    background-color: lightcoral;
+}
+
+.item-3 {
+
+    grid-area: 3/1/-1/-1;
+    background-color: lightpink;
+}
+
+.item-4 {
+    background-color: lightgreen;
+} */
